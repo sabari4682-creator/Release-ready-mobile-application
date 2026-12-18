@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AI-powered text assistant demo project" />
+  <title>AI Smart Assistant</title>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">AI FEATURE DEMO</p>
+      <h1>Smart Text Assistant</h1>
+      <p class="subtitle">Summarize text with an AI service and review the result.</p>
+    </header>
+    <section class="panel">
+      <label for="sourceText">Enter text to summarize</label>
+      <textarea id="sourceText" rows="8" placeholder="Paste an article, notes, or a paragraph here..."></textarea>
+      <div class="actions">
+        <button id="summarizeButton">Generate summary</button>
+        <span id="status" role="status" aria-live="polite">Ready</span>
+      </div>
+      <label for="summary">AI-generated summary</label>
+      <textarea id="summary" rows="6" readonly placeholder="Your summary will appear here..."></textarea>
+      <p class="hint">Set your Gemini API key in a local environment file. Never commit secrets to GitHub.</p>
+    </section>
+    <footer>Student project · AI integration · Testing · Production build</footer>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
